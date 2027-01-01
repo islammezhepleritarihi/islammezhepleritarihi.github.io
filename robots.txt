@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://islammezhepleritarihi.github.io/sitemap.xml
